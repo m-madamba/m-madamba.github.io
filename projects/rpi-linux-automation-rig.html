@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raspberry Pi / Linux Automation Rig | Max Madamba</title>
+    <meta name="description" content="Headless Raspberry Pi test and logging station running Python services on Linux with custom GPIO hardware interfacing." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS via CDN + Shared Theme Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../theme.js"></script>
+</head>
+<body class="bg-warm-bg text-warm-charcoal font-sans leading-relaxed antialiased min-h-screen flex flex-col selection:bg-slate-accent/15 selection:text-warm-charcoal">
+
+    <!-- 1. STATIC TOP HEADER -->
+    <header class="w-full bg-warm-bg border-b border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 h-14 sm:h-[60px] flex items-center justify-between gap-4">
+            <a href="../index.html" class="text-[20px] font-bold tracking-[0.1em] text-warm-charcoal uppercase hover:text-slate-accent transition-colors">
+                MAX MADAMBA
+            </a>
+
+            <a href="../Max_Madamba_Resume.pdf"
+               download
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Download Max Madamba Resume PDF"
+               class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-warm-border text-sm font-semibold text-warm-charcoal hover:bg-warm-banner/50 transition-colors">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
+                </svg>
+                <span>Resume PDF</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. COMPACT BACK-NAVIGATION BAR -->
+    <nav aria-label="Breadcrumb" class="w-full bg-warm-banner border-b border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 py-3 flex items-center justify-between gap-4 text-xs sm:text-[13px]">
+            <a href="../index.html" class="inline-flex items-center gap-1.5 font-medium text-warm-charcoal hover:text-slate-accent transition-colors">
+                <span>&larr;</span>
+                <span>Back to Projects</span>
+            </a>
+            <span class="tracking-[0.16em] text-warm-taupe uppercase font-medium">
+                Fall 2025
+            </span>
+        </div>
+    </nav>
+
+    <!-- 3. PROJECT WRITE-UP -->
+    <main class="flex-1 w-full max-w-3xl mx-auto px-6 sm:px-10 py-10 sm:py-12">
+        <article>
+            <!-- Title & Summary -->
+            <header class="pb-6 border-b border-warm-border">
+                <h1 class="text-2xl sm:text-3xl font-bold text-warm-charcoal leading-tight">
+                    Raspberry Pi / Linux Automation Rig
+                </h1>
+                <p class="mt-3 text-base text-warm-taupe leading-relaxed">
+                    Headless Raspberry Pi test and logging station running Python services on Linux with custom GPIO hardware interfacing.
+                </p>
+            </header>
+
+            <!-- Hero Visual (Swap the SVG below with <img src="../images/your-photo.jpg" alt="..." class="w-full h-full object-cover" />) -->
+            <figure class="mt-8">
+                <div class="w-full aspect-[16/10] bg-white border border-warm-card-border rounded-lg flex items-center justify-center overflow-hidden">
+                    <svg viewBox="0 0 320 200" class="w-full h-full text-warm-taupe/70" fill="none" stroke="currentColor" stroke-width="1.2">
+                        <rect x="46" y="42" width="228" height="116" rx="6" fill="#FFFFFF" stroke-width="1.4" />
+                        <line x1="66" y1="100" x2="254" y2="100" stroke-dasharray="2 3" opacity="0.5" />
+                        <line x1="160" y1="54" x2="160" y2="146" stroke-dasharray="2 3" opacity="0.4" />
+                        <path d="M66 100 L94 100 L108 64 L122 132 L136 82 L150 100 L188 100 L202 68 L216 128 L230 88 L244 100 L254 100" stroke="#3B6E8C" stroke-width="1.6" />
+                    </svg>
+                </div>
+                <figcaption class="mt-2.5 text-xs text-warm-taupe text-center">
+                    [Replace with a photo of your finished hardware, CAD render, or schematic capture]
+                </figcaption>
+            </figure>
+
+            <!-- Structured Engineering Sections -->
+            <div class="mt-10 space-y-8 text-[15px] text-warm-charcoal/90 leading-relaxed">
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Overview &amp; Goal
+                    </h2>
+                    <p class="mt-3">
+                        [Placeholder] Created an automated Raspberry Pi data acquisition rig to log environmental and electrical measurements over GPIO/I2C and serve a lightweight local status view.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Tools &amp; Specs
+                    </h2>
+                    <p class="mt-3">
+                        Raspberry Pi, Linux, Python, GPIO/I2C sensor modules, and custom benchtop wiring harness.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Design &amp; Process
+                    </h2>
+                    <p class="mt-3">
+                        Configured headless Linux services (systemd) for unattended startup and recovery, wired level-shifting and sensor breakout boards, and wrote Python scripts to parse, timestamp, and archive telemetry.
+                    </p>
+
+                    <!-- Optional 2-column gallery for schematics, breadboard tests, or CAD iterations -->
+                    <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                            [Optional photo: Schematic, PCB layout, or CAD model]
+                        </div>
+                        <div class="aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                            [Optional photo: Benchtop testing or oscilloscope capture]
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Results &amp; Validation
+                    </h2>
+                    <p class="mt-3">
+                        Maintained uninterrupted multi-day data logging with structured CSV export and rapid hardware servicing through keyed modular connectors.
+                    </p>
+                </section>
+            </div>
+
+            <!-- Bottom Back Link -->
+            <div class="mt-12 pt-6 border-t border-warm-border">
+                <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-accent hover:text-slate-accent-dark transition-colors">
+                    <span>&larr;</span>
+                    <span>Back to All Projects</span>
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <!-- 4. MINIMAL FOOTER -->
+    <footer class="w-full border-t border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 py-7 text-center text-xs tracking-wide text-warm-taupe">
+            &copy; 2026 Max Madamba &middot; Seattle, WA
+        </div>
+    </footer>
+</body>
+</html>
