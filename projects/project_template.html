@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microcontroller-Based Embedded System | Max Madamba</title>
+    <meta name="description" content="Closed-loop microcontroller prototype sampling analog and digital sensors to drive actuators with real-time serial telemetry." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS via CDN + Shared Theme Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../theme.js"></script>
+</head>
+<body class="bg-warm-bg text-warm-charcoal font-sans leading-relaxed antialiased min-h-screen flex flex-col selection:bg-slate-accent/15 selection:text-warm-charcoal">
+
+    <!-- 1. STATIC TOP HEADER -->
+    <header class="w-full bg-warm-bg border-b border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 h-14 sm:h-[60px] flex items-center justify-between gap-4">
+            <a href="../index.html" class="text-[20px] font-bold tracking-[0.1em] text-warm-charcoal uppercase hover:text-slate-accent transition-colors">
+                MAX MADAMBA
+            </a>
+
+            <a href="../Max_Madamba_Resume.pdf"
+               download
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Download Max Madamba Resume PDF"
+               class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-warm-border text-sm font-semibold text-warm-charcoal hover:bg-warm-banner/50 transition-colors">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
+                </svg>
+                <span>Resume PDF</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. COMPACT BACK-NAVIGATION BAR -->
+    <nav aria-label="Breadcrumb" class="w-full bg-warm-banner border-b border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 py-3 flex items-center justify-between gap-4 text-xs sm:text-[13px]">
+            <a href="../index.html" class="inline-flex items-center gap-1.5 font-medium text-warm-charcoal hover:text-slate-accent transition-colors">
+                <span>&larr;</span>
+                <span>Back to Projects</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- 3. SUMMARY -->
+    <main class="flex-1 w-full max-w-3xl mx-auto px-6 sm:px-10 py-10 sm:py-12">
+        <article>
+            <!-- Title & Summary -->
+            <header class="pb-6 border-b border-warm-border">
+                <h1 class="text-2xl sm:text-3xl font-bold text-warm-charcoal leading-tight">
+                    TITLE
+                </h1>
+                <p class="mt-3 text-base text-warm-taupe leading-relaxed">
+                    DESCRIPTION
+                </p>
+            </header>
+
+            <!-- Hero Visual (Swap the SVG below with <img src="../images/your-photo.jpg" alt="..." class="w-full h-full object-cover" />) -->
+            <figure class="mt-8">
+                <div class="w-full aspect-[16/10] bg-white border border-warm-card-border rounded-lg flex items-center justify-center overflow-hidden">
+                    <svg viewBox="0 0 320 200" class="w-full h-full text-warm-taupe/70" fill="none" stroke="currentColor" stroke-width="1.2">
+                        <rect x="115" y="65" width="90" height="70" rx="4" fill="#FFFFFF" stroke-width="1.4" />
+                        <text x="160" y="104" text-anchor="middle" fill="#767171" stroke="none" font-size="11" letter-spacing="2">MCU</text>
+                        <path d="M95 80h20M95 93h20M95 107h20M95 120h20M205 80h20M205 93h20M205 107h20M205 120h20" />
+                        <path d="M95 80H60V55H38M95 120H65V148H38M225 80H260V60H284M225 120H264V142H284" stroke-dasharray="3 2" />
+                        <circle cx="38" cy="55" r="4" /><circle cx="38" cy="148" r="4" />
+                        <circle cx="284" cy="60" r="4" /><circle cx="284" cy="142" r="4" />
+                    </svg>
+                </div>
+                <figcaption class="mt-2.5 text-xs text-warm-taupe text-center">
+                    [Replace with a photo of your finished hardware, CAD render, or schematic capture]
+                </figcaption>
+            </figure>
+
+            <!-- Structured Engineering Sections -->
+            <div class="mt-10 space-y-8 text-[15px] text-warm-charcoal/90 leading-relaxed">
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Overview
+                    </h2>
+                    <p class="mt-3">
+                        [Placeholder]
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Tools &amp; Specs
+                    </h2>
+                    <p class="mt-3">
+                        ESP32 / STM32 microcontroller, C, KiCad, benchtop oscilloscope, digital multimeter, and soldering station.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Design &amp; Process
+                    </h2>
+                    <p class="mt-3">
+                        [filler]
+                    </p>
+
+                    <!-- Optional 2-column gallery for schematics, breadboard tests, or CAD iterations -->
+                    <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                            [Optional photo: Schematic, PCB layout, or CAD model]
+                        </div>
+                        <div class="aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                            [Optional photo: Benchtop testing or oscilloscope capture]
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Results
+                    </h2>
+                    <p class="mt-3">
+                        [filler]
+                    </p>
+                </section>
+            </div>
+
+            <!-- Bottom Back Link -->
+            <div class="mt-12 pt-6 border-t border-warm-border">
+                <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-accent hover:text-slate-accent-dark transition-colors">
+                    <span>&larr;</span>
+                    <span>Back</span>
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <!-- 4. MINIMAL FOOTER -->
+    <footer class="w-full border-t border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 py-7 text-center text-xs tracking-wide text-warm-taupe">
+            &copy; 2026 Max Madamba &middot; Seattle, WA
+        </div>
+    </footer>
+</body>
+</html>

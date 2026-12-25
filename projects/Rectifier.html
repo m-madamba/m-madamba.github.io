@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microcontroller-Based Embedded System | Max Madamba</title>
+    <meta name="description" content="Closed-loop microcontroller prototype sampling analog and digital sensors to drive actuators with real-time serial telemetry." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS via CDN + Shared Theme Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../theme.js"></script>
+</head>
+<body class="bg-warm-bg text-warm-charcoal font-sans leading-relaxed antialiased min-h-screen flex flex-col selection:bg-slate-accent/15 selection:text-warm-charcoal">
+
+    <!-- 1. STATIC TOP HEADER -->
+    <header class="w-full bg-warm-bg border-b border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 h-14 sm:h-[60px] flex items-center justify-between gap-4">
+            <a href="../index.html" class="text-[20px] font-bold tracking-[0.1em] text-warm-charcoal uppercase hover:text-slate-accent transition-colors">
+                MAX MADAMBA
+            </a>
+
+            <a href="../Max_Madamba_Resume.pdf"
+               download
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Download Max Madamba Resume PDF"
+               class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-warm-border text-sm font-semibold text-warm-charcoal hover:bg-warm-banner/50 transition-colors">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
+                </svg>
+                <span>Resume PDF</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. COMPACT BACK-NAVIGATION BAR -->
+    <nav aria-label="Breadcrumb" class="w-full bg-warm-banner border-b border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 py-3 flex items-center justify-between gap-4 text-xs sm:text-[13px]">
+            <a href="../index.html" class="inline-flex items-center gap-1.5 font-medium text-warm-charcoal hover:text-slate-accent transition-colors">
+                <span>&larr;</span>
+                <span>Back to Projects</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- 3. SUMMARY -->
+    <main class="flex-1 w-full max-w-3xl mx-auto px-6 sm:px-10 py-10 sm:py-12">
+        <article>
+            <!-- Title & Summary -->
+            <header class="pb-6 border-b border-warm-border">
+                <h1 class="text-2xl sm:text-3xl font-bold text-warm-charcoal leading-tight">
+                    Variable Output Full-Wave Bridge Rectifier
+                </h1>
+                <p class="mt-3 text-base text-warm-taupe leading-relaxed">
+                    UW EE331 Devices and Circuits Lab Project: AC-to-DC voltage rectifier with boosted and adjustable output voltage.
+                </p>
+            </header>
+
+            <!-- Hero Visual (Swap the SVG below with <img src="../images/your-photo.jpg" alt="..." class="w-full h-full object-cover" />) -->
+            <figure class="mt-8">
+                <div class="w-full aspect-[16/10] bg-white border border-warm-card-border rounded-lg flex items-center justify-center overflow-hidden">
+                    <img src="../images/rect/rect_thumbnail.jpg" viewBox="0 0 320 200" class="w-full h-full object-cover" fill="none" stroke="currentColor" stroke-width="1.2">
+
+                </div>
+                <!--<figcaption class="mt-2.5 text-xs text-warm-taupe text-center">
+        [Replace with a photo of your finished hardware, CAD render, or schematic capture]
+    </figcaption>-->
+            </figure>
+
+            <!-- Structured Engineering Sections -->
+            <div class="mt-10 space-y-8 text-[15px] text-warm-charcoal/90 leading-relaxed">
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Overview
+                    </h2>
+                    <p class="mt-3">
+
+                            <ul>
+                                <li class="font-semibold">Required Project Specifications:
+                                    <ul style="padding-left: 24px; list-style-type:numeric" class="font-normal">
+                                        <li>
+                                            Input voltage of ±7.5 VAC, obtained from the laboratory transformer.
+                                        </li>
+
+                                        <li>
+                                            Continuously adjustable output voltage of +10.0 VDC to +20.0 VDC which can deliver from 0.0 to
+                                            1.0 mA of current to a load at any of the above voltage.
+                                        </li>
+
+                                        <li>
+                                            Output voltage must be adjustable by means of a single potentiometer in the circuit.
+                                        </li>
+
+                                        <li>
+                                            The circuit must employ a rectifier and a capacitive filter which establish an unregulated DC
+                                            voltage of approximately 10 V with a ripple of less than 1.0 V.
+                                        </li>
+
+                                        <li>
+                                            The circuit must employ a boost topology comprising a transistor switched inductor and a catch
+                                            diode that feeds an output capacitor. Each of these four parts must operate within their rated
+                                            limits.
+                                        </li>
+
+                                        <li>
+                                            The transistor switch must be clocked by a function generator with a frequency of between 10 kHz
+                                            to 100 kHz.
+                                        </li>
+
+                                        <li>The DC output voltage of the converter must have less than 100 mV of ripple.</li>
+                                    </ul>
+                            </li>
+                                
+                            </ul>
+                            
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Tools &amp; Specs
+                    </h2>
+                    <p class="mt-3">
+                        Lab equipment used: benchtop oscilloscope, digital multimeter, and soldering station.
+                        Only components provided in lab kit allowed. 
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Design &amp; Process
+                    </h2>
+                    <p class="mt-3">
+                        Immediately, we create a voltage input rectifier using a standard bridge configuration using four diodes. This gives us a positive voltage with a ~7.5V peak 60Hz waveform as our output voltage.
+                        <br />
+                        <br />
+                        To construct the boost convertor using a inductor, we require a fast-switching gate input to a transistor dis- and re-connecting the transistor to ground and to the output. This rapid switching generates high voltage across the inductor, which is captured by an on output capacitor.
+                    </p>
+
+                    <!-- Optional 2-column gallery for schematics, breadboard tests, or CAD iterations -->
+                    <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <img src="../images/rect/rect_sch1.jpg" class="aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe" alt="Bridge Rectifier">
+                        <img src="../images/rect/rect_sch3.jpg" class="aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe" alt="Boost Conversion">
+                    </div>
+
+                    <p class="mt-3">
+                        To create the fast-switching for the voltage boost, we will use a 555 clock IC. This chip can generate a constant square waveform.
+                        <br />
+                        <br />
+                        Generating a square wave using the 555 requires tuning the trigger, discharge, and threshold pins to switch based on RC discharge times, creating the high-low waveform at the output.
+                        By using a potentiometer, we gain control over the frequency of this waveform, allowing us to control our voltage boost by controlling the rate of change of the current at the inductor
+
+
+
+                    </p>
+
+                    <!-- Single centered image -->
+                    <figure class="mt-6 max-w-sm mx-auto">
+                        <div class="aspect-[4/3] bg-white border border-warm-card-border rounded-lg overflow-hidden">
+                            <img src="../images/rect/rect_sch2.jpg"
+                                 
+                                 class="w-full h-full object-cover" />
+                        </div>
+
+                    </figure>
+
+                    <p class="mt-3">
+                        Finally, the output voltage is stabilized by a large parallel RC circuit. Total output voltage is clipped by Zener diodes to a maximum of ~+20V.
+                    </p>
+
+                    <figure class="mt-6 max-w-xl mx-auto">
+                        <div class="bg-white border border-warm-card-border rounded-lg overflow-hidden">
+                            <img src="../images/rect/rect_blockDiagram.jpg"
+                                 
+                                 class="w-full h-full object-cover" />
+                        </div>
+
+                    </figure>
+
+                    <p class="mt-3">
+                        The final circuit took a much different direction.
+                        <br /><br />
+                        Instead of using the 555's normal output, we instead used the input waveform at the chip's trigger pin. This instead gives a triangle waveform at a fixed frequency of about ~33kHz.
+                        <br />
+                        This waveform is then pushed through an op-amp comparator, transforming it into a pseudo-square waveform with very high propagation times. We stabilize this signal by pushing it through yet another transformation - using a CMOS inverter, we now have a two-level waveform.
+                    </p>
+
+                    <!-- Optional 2-column gallery for schematics, breadboard tests, or CAD iterations -->
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <img src="../images/rect/rect_triangleWave.jpg" class="w-full h-full object-cover aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                        <img src="../images/rect/rect_comparator.jpg" class="w-full h-full object-cover aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                    </div>
+
+                    <!-- Single centered image -->
+                    <figure class="mt-6 max-w-sm mx-auto">
+                        <div class="aspect-[4/3] bg-white border border-warm-card-border rounded-lg overflow-hidden">
+                            <img src="../images/rect/rect_inverter.jpg"
+                                 
+                                 class="w-full h-full object-cover" />
+                        </div>
+                    </figure>
+
+                    <p class="mt-3">
+                        Instead of the controlling the switching cycle, final voltage control was done at the output using the potentiometer at the output in series with Zener diodes clipping to a maximum of ~+20V.
+                    </p>
+
+                </section>
+
+                <section>
+                    <h2 class="text-xs font-bold tracking-[0.18em] text-warm-taupe uppercase pb-2 border-b border-warm-card-border">
+                        Results
+                    </h2>
+                    <p class="mt-3">
+                        Final circuit oscilloscope readings at maximum and minimum potentiometer resistance:
+                    </p>
+                    <!-- Optional 2-column gallery for schematics, breadboard tests, or CAD iterations -->
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <img src="../images/rect/rect_outH.jpg" class="w-full h-full object-cover aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                        <img src="../images/rect/rect_outL.jpg" class="w-full h-full object-cover aspect-[4/3] bg-white border border-dashed border-warm-border rounded-lg flex items-center justify-center p-4 text-center text-xs text-warm-taupe">
+                    </div>
+
+                    <p class="mt-3">
+                        Operating output at load resistances:
+
+                        <ul style="padding-left: 24px; list-style-type: circle;" class="font-normal">
+                            <li>100kΩ: 7.6V - 19.2V, Max. 0.6V Ripple </li>
+                            <li>20kΩ: 8.0V - 19.8V, Max.1.0V Ripple</li>
+                            <li>10kΩ: 8.2-19.8V, Max. 1.2V Ripple</li>
+
+
+                        </ul>
+                    </p>
+
+                    <p style="text-indent: 20px;" class="mt-6">
+
+                        In this project, we used our knowledge of diodes and transistors to create a circuit able to convert a sinusoidal AC input into a boosted and controllable DC output. Diodes are used to create one-way voltage gates, allowing for AC input to be rectified, and for capacitors to hold charge in only one direction. Using a transistor with a high-frequency switching gate voltage, large instantaneous changes in current are created, and an inductor creates high boost voltages. Zener diodes are used for voltage regulation, as their reverse voltage can be used to hold a steady voltage under a large bias. Combining each of these elements, we created a circuit capable of creating an adjustable DC voltage under the specified conditions.
+                        Our final circuit was able to fulfill the boost requirements; our lower bounds were slightly lower than 10V.
+                    </p>
+                    <p style="text-indent: 20px;" class="mt-2">
+                        Additionally, our ripple voltages were also above the desired specification. Some of the issues in our circuit may be due to manufacturing tolerances and errors, allowing for unexpected values. Unexpected resistances and capacitances may also have been introduced through the real-world components of our circuit, such as in the breadboard and the wires. For example, the lower bound of our final output is regulated by two 4.7V Zener diodes in series, giving an expected output voltage of about 9.4V. In our circuit, the lower bound was found to be lower than this value, despite the nominal ratings of the Zener diodes. The additional components we used to hone the transistor switching input may also have introduced errors, as each IC component increased the footprint of the circuit. Attempts were made to normalize these values. We attempted to decrease the output voltage by increasing the load capacitance, which slowed the charging and switching of the circuit.
+                    </p><p style="text-indent: 20px;" class="mt-2">
+                        Simplifying our circuit may have allowed for more ideal numbers, such as lower ripple and faster switching speed. Our final circuit had several additional features. In addition to controlling the output via a Zener diode, a potentiometer could be used at the op-amp comparator to control the bias and the duty cycle of the transistor switching waveform. This allowed an even greater range of control over the output voltage. All circuit elements stayed within the nominal safety margins for operation.
+                    </p>
+
+
+                </section>
+            </div>
+
+            <!-- Bottom Back Link -->
+            <div class="mt-12 pt-6 border-t border-warm-border">
+                <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-accent hover:text-slate-accent-dark transition-colors">
+                    <span>&larr;</span>
+                    <span>Back</span>
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <!-- 4. MINIMAL FOOTER -->
+    <footer class="w-full border-t border-warm-border">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 py-7 text-center text-xs tracking-wide text-warm-taupe">
+            &copy; 2026 Max Madamba &middot; Seattle, WA
+        </div>
+    </footer>
+</body>
+</html>
